@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ZOWIF">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#073451"/>
+      <stop offset="100%" stop-color="#0F4C81"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <g fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="21" r="3.4"/>
+    <polyline points="15.4,21 20,21 22.2,23.5"/>
+    <circle cx="12" cy="43" r="3.4"/>
+    <polyline points="15.4,43 20,43 22.2,40.5"/>
+  </g>
+  <path fill="#FFFFFF" d="M27,18 H50.5 C52,18 53,19 53,20.5 V23.5 C53,24.8 52.5,25.8 51.7,26.8 L35.5,40 H50.5 C52,40 53,41 53,42.5 V43.5 C53,45 52,46 50.5,46 H27 C25.5,46 24.5,45 24.5,43.5 V40.5 C24.5,39.2 25,38.2 25.8,37.2 L42,24 H27 C25.5,24 24.5,23 24.5,21.5 V20.5 C24.5,19 25.5,18 27,18 Z"/>
+</svg>
