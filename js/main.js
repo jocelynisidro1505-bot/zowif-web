@@ -6,7 +6,7 @@ const WHATSAPP_CONFIG = {
 };
 
 // Fecha objetivo de lanzamiento (ej. "2027-01-31T12:00:00"). Vacío = 30 días desde hoy.
-const LAUNCH_DATE = "";
+const LAUNCH_DATE = "2027-03-22T12:00:00";
 
 document.addEventListener("DOMContentLoaded", () => {
   // Año automático en el footer
